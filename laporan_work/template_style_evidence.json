@@ -1,0 +1,113 @@
+{
+  "input": "C:\\Users\\moftt\\Downloads\\Template FINAL PROJECT INFORMATIKA UNU YOGYAKARTA.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 105,
+  "direct_paragraph_formatting_paragraphs": 14,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "LAPORAN FINAL PROJECT\n[JUDUL PROYEK]",
+      "style": "Normal"
+    },
+    {
+      "para_index": 7,
+      "text": "MATA KULIAH [NAMA MK]\nDOSEN PENGAMPU: [NAMA Dosen Pengampu MK]",
+      "style": "Normal"
+    },
+    {
+      "para_index": 14,
+      "text": "[Nama Lengkap]\t\t\t\t([NIM])",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 15,
+      "text": "[Nama Lengkap]\t\t\t\t([NIM])",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 16,
+      "text": "[Nama Lengkap]\t\t\t\t([NIM])",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 20,
+      "text": "PROGRAM STUDI INFORMATIKA",
+      "style": "Normal"
+    },
+    {
+      "para_index": 21,
+      "text": "FAKULTAS TEKNOLOGI INFORMASI",
+      "style": "Normal"
+    },
+    {
+      "para_index": 22,
+      "text": "UNIVERSITAS NAHDLATUL ULAMA YOGYAKARTA",
+      "style": "Normal"
+    },
+    {
+      "para_index": 23,
+      "text": "2026",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "LAPORAN ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "FINAL",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": " PROJECT",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "\n",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "[JUDUL PROYEK]",
+        "style": "Normal"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 14,
+        "text": "[Nama Lengkap]\t\t\t\t([NIM])",
+        "style": "List Paragraph"
+      },
+      {
+        "para_index": 15,
+        "text": "[Nama Lengkap]\t\t\t\t([NIM])",
+        "style": "List Paragraph"
+      },
+      {
+        "para_index": 16,
+        "text": "[Nama Lengkap]\t\t\t\t([NIM])",
+        "style": "List Paragraph"
+      },
+      {
+        "para_index": 31,
+        "text": "",
+        "style": "table of figures"
+      },
+      {
+        "para_index": 44,
+        "text": "Misal : ",
+        "style": "Paragraph"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

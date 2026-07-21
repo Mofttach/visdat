@@ -1,0 +1,171 @@
+{
+  "input": "C:\\Users\\moftt\\OneDrive\\Documents\\GitHub\\visdat\\Laporan_Final_Project_Visualisasi_Data_Nakes_Revisi.docx",
+  "fonts_by_char_count": {
+    "Arial": 33910,
+    "Cambria Math": 491
+  },
+  "direct_run_formatting_runs": 1325,
+  "direct_paragraph_formatting_paragraphs": 1208,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 11,
+      "text": "Aisyah Nur Fadila 231111004",
+      "style": "Normal"
+    },
+    {
+      "para_index": 12,
+      "text": "Malihatus Saniyah 231111024",
+      "style": "Normal"
+    },
+    {
+      "para_index": 13,
+      "text": "Mohammad Fattachul 'Alim 231111025",
+      "style": "Normal"
+    },
+    {
+      "para_index": 14,
+      "text": "Nova Anugrahini 231111040",
+      "style": "Normal"
+    },
+    {
+      "para_index": 18,
+      "text": "PROGRAM STUDI INFORMATIKA",
+      "style": "Normal"
+    },
+    {
+      "para_index": 19,
+      "text": "FAKULTAS TEKNOLOGI INFORMASI",
+      "style": "Normal"
+    },
+    {
+      "para_index": 20,
+      "text": "UNIVERSITAS NAHDLATUL ULAMA YOGYAKARTA",
+      "style": "Normal"
+    },
+    {
+      "para_index": 21,
+      "text": "2026",
+      "style": "Normal"
+    },
+    {
+      "para_index": 230,
+      "text": "Komponen",
+      "style": "Normal"
+    },
+    {
+      "para_index": 231,
+      "text": "Sumber",
+      "style": "Normal"
+    },
+    {
+      "para_index": 232,
+      "text": "Tahun",
+      "style": "Normal"
+    },
+    {
+      "para_index": 233,
+      "text": "Satuan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 234,
+      "text": "Kegunaan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 255,
+      "text": "Kolom",
+      "style": "Normal"
+    },
+    {
+      "para_index": 256,
+      "text": "Deskripsi",
+      "style": "Normal"
+    },
+    {
+      "para_index": 257,
+      "text": "Tipe",
+      "style": "Normal"
+    },
+    {
+      "para_index": 258,
+      "text": "Skala",
+      "style": "Normal"
+    },
+    {
+      "para_index": 259,
+      "text": "Sumber",
+      "style": "Normal"
+    },
+    {
+      "para_index": 260,
+      "text": "Satuan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 327,
+      "text": "Tahun",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "LAPORAN FINAL PROJECT\nVISUALISASI DISPARITAS DOKTER DAN AKSES PUSKESMAS DI INDON",
+        "style": "Normal"
+      },
+      {
+        "para_index": 7,
+        "run_text": "MATA KULIAH VISUALISASI DATA\nDOSEN PENGAMPU: JOANG IPMAWATI, S.KOM., M.KOM.",
+        "style": "Normal"
+      },
+      {
+        "para_index": 10,
+        "run_text": "Disusun Oleh:",
+        "style": "Normal"
+      },
+      {
+        "para_index": 11,
+        "run_text": "Aisyah Nur Fadila 231111004",
+        "style": "Normal"
+      },
+      {
+        "para_index": 12,
+        "run_text": "Malihatus Saniyah 231111024",
+        "style": "Normal"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 61,
+        "text": "1. Bagaimana disparitas rasio dokter antarprovinsi di Indonesia pada tahun 2024?",
+        "style": "Paragraph"
+      },
+      {
+        "para_index": 62,
+        "text": "2. Bagaimana perubahan jumlah Puskesmas dan persentase Puskesmas tanpa dokter pada tahun 2021 sampai 2024?",
+        "style": "Paragraph"
+      },
+      {
+        "para_index": 63,
+        "text": "3. Provinsi mana yang memiliki rasio dokter rendah dan persentase Puskesmas tanpa dokter tinggi?",
+        "style": "Paragraph"
+      },
+      {
+        "para_index": 64,
+        "text": "4. Bagaimana visualisasi data dapat membantu menentukan prioritas penambahan atau redistribusi dokter?",
+        "style": "Paragraph"
+      },
+      {
+        "para_index": 67,
+        "text": "1. Menganalisis disparitas rasio dokter antarprovinsi di Indonesia pada data tahun 2024.",
+        "style": "Paragraph"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
