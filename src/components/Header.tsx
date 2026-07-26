@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Cross, Search, X } from 'lucide-react';
+import { Search, X } from 'lucide-react';
 import { useDashboard } from '../lib/useData';
 import type { Wilayah } from '../lib/metrics';
 import { getWilayah } from '../lib/metrics';
@@ -53,12 +53,9 @@ export default function Header() {
   return (
     <header className="header" id="header">
       <div className="header-left">
-        <div className="header-logo" aria-hidden="true">
-          <Cross size={21} strokeWidth={2} />
-        </div>
         <div className="header-copy">
-          <h1 className="header-title">Disparitas Dokter dan Akses Puskesmas Indonesia</h1>
-          <span className="header-source">BPS dan Kemenkes SISDMK, 2021 sampai 2024</span>
+          <span className="header-title">Filter data</span>
+          <span className="header-source">Pilih tahun, wilayah, atau sorot satu provinsi</span>
         </div>
       </div>
       <div className="header-right">
